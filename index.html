@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>PraRoz Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+
+.main{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+    background-size: cover;
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    color: orange;
+    font-size: 28px;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+}
+
+.menu ul li{
+    margin: 0 20px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.search{
+    display: flex;
+}
+
+.srch{
+    padding: 8px;
+    border: none;
+}
+
+.btn{
+    background: orange;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+}
+
+.content{
+    width: 1200px;
+    margin: auto;
+    color: white;
+    position: relative;
+}
+
+.content h1{
+    font-size: 50px;
+    margin-top: 100px;
+}
+
+.content span{
+    color: orange;
+}
+
+.par{
+    margin-top: 20px;
+    line-height: 25px;
+}
+
+.cn{
+    margin-top: 20px;
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+}
+
+.cn a{
+    color: white;
+    text-decoration: none;
+}
+
+.form{
+    width: 250px;
+    height: 350px;
+    background: black;
+    position: absolute;
+    top: 100px;
+    right: 0;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.form h2{
+    background: white;
+    color: orange;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.form input{
+    width: 100%;
+    height: 35px;
+    margin-top: 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid orange;
+    color: white;
+}
+
+.btnn{
+    width: 100%;
+    height: 40px;
+    background: orange;
+    border: none;
+    margin-top: 20px;
+    color: white;
+}
+
+.link{
+    margin-top: 10px;
+    text-align: center;
+}
+
+.link a{
+    color: orange;
+}
+
+.liw{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.icons{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.icons span{
+    margin: 5px
+</style>
+<body>
+
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">PraRoz</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">SERVICE</a></li>
+                    <li><a href="#">DESIGN</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <input class="srch" type="search" placeholder="Type to Search">
+                <button class="btn">Search</button>
+            </div>
+        </div>
+
+        <div class="content">
+            <h1>Web Design & <br><span>Development</span> <br>Course</h1>
+            <p class="par">
+                Web Design is a specialisation of the design stream.
+                They also use HTML, CSS, WYSIWYG editing software.
+            </p>
+
+            <button class="cn"><a href="#">JOIN US</a></button>
+
+            <div class="form">
+                <h2>Login Here</h2>
+                <input type="email" placeholder="Enter Email Here">
+                <input type="password" placeholder="Enter Password Here">
+                <button class="btnn">Login</button>
+
+                <p class="link">Don't have an account?<br>
+                <a href="#">Sign up here</a></p>
+
+                <p class="liw">Log in with</p>
+
+                <div class="icons">
+                    <span>F</span>
+                    <span>I</span>
+                    <span>T</span>
+                    <span>G</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
